@@ -2,7 +2,7 @@
 
 > Fotògraf professional, editor gràfic i activista cultural a Barcelona. Especialitzat en festivals de música, concerts i arts escèniques. Fundador de 112 Books (2020) i impulsor de Ressona.eu (2026). Resident a la Nau Bostik, Nou Barris, Barcelona.
 
-Last-Updated: 2026-11-18
+Last-Updated: 2026-12-30
 Canonical: https://about.pocallum.cat/
 Language: ca (primary), en (/en/), es (/es/)
 
@@ -144,6 +144,7 @@ Joan Linux Martínez ha estat fotògraf del Barcelona Blues Festival ininterromp
 - Amic Cultura: "Els tres llibres de fotos que retraten la Barcelona que no coneixes"
 - CulturaB: "Tres llibres que retraten una Barcelona que no t'imagines"
 - Amic Cultura: "Dos veïns de la Prosperitat publiquen un llibre que combina retrats i relats sense conèixer els protagonistes"
+- CulturaB: "«Hem aixecat la Nau Bostik sense demanar diners»: 10 anys d'un somni veïnal"
 - CulturaB: "El llibre de retrats que va néixer d'una nevera plena de desconeguts"
 - CulturaB: "Retrats de 40 anys de Blues a Barcelona"
 - The New Barcelona Post: "Joan Linux Martínez: instantànies en blau nit"
